@@ -1,0 +1,14 @@
+name: FKTaupeGun
+version: ${project.version}
+author: Dragon
+main: fk.dragon.taupegun.Main
+depend: [FKUHC]
+
+commands:
+  t:
+    description: Parle aux autres taupes.
+    usage: /t <message>
+  claim:
+    description: Donne un kit de taupe au hasard.
+  reveal:
+    description: Révèle à tous que vous êtes une taupe.

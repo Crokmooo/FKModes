@@ -1,0 +1,21 @@
+# Valeurs par défaut du mode. Les réglages choisis en jeu sont enregistrés dans le config.yml de FKUHC,
+# pour être inclus dans ses templates.
+modes:
+  taupegun:
+    # true : tirage dans chaque équipe, false : au hasard parmi tous les joueurs
+    par_equipe: true
+    taupes_par_equipe: 1
+    taupes_total: 4
+    # Taille des équipes de taupes, 0 = toutes ensemble
+    taille_groupe: 0
+    tirage:
+      h: 0
+      m: 20
+      s: 0
+    super:
+      actif: false
+      nombre: 1
+      tirage:
+        h: 0
+        m: 30
+        s: 0
