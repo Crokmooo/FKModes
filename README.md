@@ -1,6 +1,6 @@
 # FKSlaveMarket
 
-Mode de jeu Slave Market pour [FKUHC](../FKUHC) : les équipes se forment aux enchères avant la partie.
+Mode de jeu Slave Market pour [FKUHC](../../FKUHC) : les équipes se forment aux enchères avant la partie.
 Il apparaît tout seul dans « Modes de Jeux » quand les deux plugins sont sur le serveur.
 
 ## Compiler
