@@ -1,6 +1,6 @@
 # FKTaupeGun
 
-Mode de jeu Taupe Gun pour [FKUHC](../FKUHC). Il apparaît tout seul dans « Modes de Jeux » quand les deux plugins
+Mode de jeu Taupe Gun pour [FKUHC](../../FKUHC). Il apparaît tout seul dans « Modes de Jeux » quand les deux plugins
 sont sur le serveur. Clic gauche pour le choisir, clic droit pour le configurer.
 
 ## Compiler
