@@ -1,0 +1,5 @@
+name: FKSwitch
+version: ${project.version}
+author: Dragon
+main: fk.dragon.switchuhc.Main
+depend: [FKUHC]

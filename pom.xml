@@ -13,5 +13,6 @@
     <modules>
         <module>FKTaupeGun</module>
         <module>FKSlaveMarket</module>
+        <module>FKSwitch</module>
     </modules>
 </project>

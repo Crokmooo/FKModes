@@ -4,6 +4,7 @@ Modes de jeu pour [FKUHC](../FKUHC). Chaque mode est un plugin à part : n'insta
 
 - [FKTaupeGun](FKTaupeGun) : des taupes trahissent leur équipe en cours de partie
 - [FKSlaveMarket](FKSlaveMarket) : les équipes se forment aux enchères
+- [FKSwitch](FKSwitch) : des joueurs changent d'équipe à intervalles réguliers
 
 ## Compiler
 

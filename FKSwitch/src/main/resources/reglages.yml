@@ -1,0 +1,20 @@
+# Valeurs par défaut du mode. Les réglages choisis en jeu sont enregistrés dans le config.yml de FKUHC,
+# pour être inclus dans ses templates.
+modes:
+  switch:
+    premier:
+      h: 0
+      m: 30
+      s: 0
+    intervalle:
+      h: 0
+      m: 15
+      s: 0
+    # Plus aucun switch après ce temps de jeu, 0 = jamais d'arrêt
+    fin:
+      h: 0
+      m: 0
+      s: 0
+    joueurs_par_equipe: 1
+    teleportation: true
+    inventaires: false
