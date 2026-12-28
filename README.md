@@ -1,4 +1,4 @@
-# FKScenario
+# FKModes
 
 Modes de jeu pour [FKUHC](../FKUHC). Chaque mode est un plugin à part : n'installez que ceux que vous voulez.
 
