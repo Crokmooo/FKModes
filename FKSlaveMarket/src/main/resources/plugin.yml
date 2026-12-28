@@ -1,0 +1,12 @@
+name: FKSlaveMarket
+version: ${project.version}
+author: Dragon
+main: fk.dragon.slavemarket.Main
+depend: [FKUHC]
+
+commands:
+  bid:
+    description: Propose un prix pour le joueur en vente.
+    usage: /bid <montant>
+  market:
+    description: Gère les enchères et leur salle.

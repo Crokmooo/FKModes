@@ -1,0 +1,15 @@
+# Valeurs par défaut du mode. Les réglages choisis en jeu sont enregistrés dans le config.yml de FKUHC,
+# pour être inclus dans ses templates.
+modes:
+  slavemarket:
+    # true : acheteurs tirés au sort, false : choisis par l'host
+    acheteurs_hasard: false
+    # Seulement pour le tirage au sort
+    nombre_acheteurs: 4
+    budget: 64
+    # Durée d'une vente, et temps minimum restant après une enchère, en secondes
+    duree: 20
+    rallonge: 5
+    # Taille maximum d'une équipe, acheteur compris, 0 = sans limite
+    taille_max: 0
+    garder_diamants: false
